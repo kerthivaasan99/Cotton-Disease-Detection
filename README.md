@@ -123,5 +123,5 @@ All uploaded files are saved in static/uploads/.
 # 🙌 Credits
 
 Developed as part of a final-year project in Computer Science & Engineering
-# By: Vinod Kumar M M– Er. Perumal Manikekalai College of engineering, 2025
+# By: KERTHI VAASAN R S– Er. Perumal Manikekalai College of engineering, 2025
 
