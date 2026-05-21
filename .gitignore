@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 cotton_disease.db
 static/uploads/
+cotton_disease_model.h5
